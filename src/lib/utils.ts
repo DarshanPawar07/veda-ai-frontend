@@ -1,0 +1,28 @@
+export const formatDate = (
+  date: string
+) => {
+
+  return new Date(date)
+    .toLocaleDateString(
+      "en-IN",
+      {
+        day: "numeric",
+        month: "short",
+        year: "numeric",
+      }
+    );
+};
+
+export const truncateText = (
+  text: string,
+  limit: number
+) => {
+
+  if (text.length <= limit)
+    return text;
+
+  return (
+    text.slice(0, limit) +
+    "..."
+  );
+};
