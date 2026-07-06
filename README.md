@@ -1,36 +1,241 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# VedaAI 🚀
 
-## Getting Started
+An AI-powered assignment and question paper generation platform that helps educators and students create structured academic papers instantly using Generative AI.
 
-First, run the development server:
+---
+
+## 🌐 Live Demo
+
+**Frontend:**  
+https://veda-ai-frontend-gamma.vercel.app/
+
+**Backend API:**  
+https://veda-ai-backend-production.up.railway.app/
+
+---
+
+## ✨ Features
+
+- 🤖 Generate complete assignment papers using AI
+- 📝 Custom assignment title and instructions
+- 📚 Configure total questions and marks
+- ⚡ Automatic question paper generation
+- 👀 View generated papers instantly
+- 📂 Assignment history dashboard
+- 📄 Detailed paper view with sections and questions
+- 📱 Fully responsive user interface
+- 💾 MongoDB-based data storage
+- ☁️ Railway + Vercel deployment
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+
+### Backend
+
+- Node.js
+- Express.js
+- TypeScript
+- MongoDB
+- Mongoose
+
+### AI Integration
+
+- Groq API
+- Google Generative AI
+
+### Queue & Processing
+
+- BullMQ
+- Redis
+
+### Deployment
+
+- Vercel (Frontend)
+- Railway (Backend)
+
+---
+
+## 📂 Project Architecture
+
+```text
+VedaAI
+│
+├── frontend
+│   ├── src
+│   │   ├── app
+│   │   ├── components
+│   │   ├── lib
+│   │   └── hooks
+│   └── public
+│
+├── backend
+│   ├── src
+│   │   ├── config
+│   │   ├── controllers
+│   │   ├── middleware
+│   │   ├── models
+│   │   ├── routes
+│   │   ├── services
+│   │   ├── utils
+│   │   └── workers
+│   └── uploads
+│
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/DarshanPawar07/veda-ai-backend.git
+```
+
+---
+
+### Backend Setup
+
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file:
+
+```env
+PORT=5000
+
+MONGODB_URI=your_mongodb_uri
+
+REDIS_URL=your_redis_url
+
+GROQ_API_KEY=your_groq_api_key
+
+GOOGLE_API_KEY=your_google_api_key
+```
+
+Run the backend:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Frontend Setup
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+cd frontend
+npm install
+```
 
-## Learn More
+Create a `.env.local` file:
 
-To learn more about Next.js, take a look at the following resources:
+```env
+NEXT_PUBLIC_API_URL=http://localhost:5000
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Run the frontend:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run dev
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🚀 Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Backend (Railway)
+
+**Platform:** Railway
+
+**URL**
+
+https://veda-ai-backend-production.up.railway.app/
+
+**Environment Variables**
+
+```env
+PORT
+MONGODB_URI
+REDIS_URL
+GROQ_API_KEY
+GOOGLE_API_KEY
+```
+
+---
+
+### Frontend (Vercel)
+
+**Platform:** Vercel
+
+**URL**
+
+https://veda-ai-frontend-gamma.vercel.app/
+
+**Environment Variable**
+
+```env
+NEXT_PUBLIC_API_URL=https://veda-ai-backend-production.up.railway.app
+```
+
+---
+
+## 📸 Application Workflow
+
+1. Open the dashboard.
+2. Enter the assignment title.
+3. Add assignment instructions.
+4. Select the number of questions.
+5. Select the total marks.
+6. Click **Generate Paper**.
+7. AI generates a complete assignment.
+8. View the generated paper instantly.
+9. Access previously generated papers from **Recent Papers**.
+
+---
+
+## 🎯 Future Improvements
+
+- 🔐 User Authentication
+- 👨‍🏫 Teacher & Student Dashboards
+- 📄 Export to PDF & DOCX
+- ☁️ Cloud Storage Integration
+- 🤝 Assignment Sharing
+- 📚 Subject-wise Templates
+- 🎚️ Difficulty Level Customization
+- 📊 Analytics Dashboard
+
+---
+
+## 👨‍💻 Author
+
+**Darshan Pawar**
+
+Software Developer | MERN Stack Developer | AI Enthusiast
+
+**GitHub**  
+https://github.com/DarshanPawar07
+
+**LinkedIn**  
+https://www.linkedin.com/in/darshan-pawar07/
+
+---
+
+## 📄 License
+
+This project is created for educational and portfolio purposes.
+
+---
+
+⭐ If you found this project helpful, don't forget to **star the repository**!
